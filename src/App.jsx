@@ -1,198 +1,264 @@
-
 import './App.css'
 
-import heroImg from './assets/hero.png'
+import photo from './assets/photo.jpeg'
 
-import image1 from './assets/JavaScript-Logo.png'
-import image2 from './assets/HTML5_logo_and_wordmark.svg.webp'
-import image3 from './assets/css-3.svg'
+import html from './assets/HTML5_logo_and_wordmark.svg.webp'
+import css from './assets/css-3.svg'
+import javascript from './assets/JavaScript-Logo.png'
 
 import project1 from './assets/images.jpg'
 import project2 from './assets/cyber.jpg'
-import photo from './assets/photo.jpeg'
 
 function App() {
-
   return (
-    <>
-      <div className="container">
+    <div className="portfolio">
 
-        {/* HEADER */}
+      {/* NAVBAR */}
+      <nav className="navbar">
+        <a href="#home" className="logo">Portfolio<span>.</span></a>
 
-        <div className="main">
-          <h1>🌿 PORTFOLIO</h1>
+        <div className="nav-links">
+          <a href="#home">Home</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
         </div>
+      </nav>
 
+      {/* HERO */}
+      <section className="hero" id="home">
 
-        {/* INTRODUCTION */}
+        <div className="hero-left">
+          <p className="hero-label"></p>
 
-        <div className="hero">
+          <h1>
+            Frontend
+            <span>Developer</span>
+          </h1>
 
-          <div className="hero-text">
-            <h3>HELLO, I'M</h3>
-            <h1>Priyadarshini</h1>
-            <h2>Frontend Developer</h2>
+          <p className="hero-intro">
+            I'm a frontend developer
+            creating clean, thoughtful
+            digital experiences.
+          </p>
 
-            <p>
-               A passionate Computer
-              Science graduate interested in creating modern,
-              responsive, and user-friendly web experiences.
-              I enjoy transforming ideas into clean and
-              interactive websites using HTML, CSS,
-              JavaScript, and React.
-            </p>
-
+          <div className="hero-bottom">
             
-          </div>
 
-          <div className="hero-image">
-            <img src={photo} alt="Priya" />
-          </div>
+            <div className="hero-line"></div>
 
+            <p className="hero-description">
+              A Computer Science graduate interested
+              in building modern and responsive
+              websites.
+            </p>
+          </div>
         </div>
 
-
-      
-
-
-        {/* EDUCATION */}
-
-        <div className="edu">
-
-          <div className="edu-left">
-            <h1>🎓 Education</h1>
-            <h2>My Academic Journey</h2>
-
-            <p>
-              A dedicated learner with a strong foundation
-              in Computer Science and Engineering.
+        <div className="hero-right">
+          <div className="hero-right-content">
+            <p className="small-label">A LITTLE ABOUT ME</p>
+            <h2>Priyadarshini.</h2>
+            <p className="hero-tagline">
+              Designing with purpose.<br />
+              Developing with passion.
             </p>
           </div>
 
-
-          <div className="edu-right">
-
-            <div className="eduinfo">
-              <h3>B.Tech – Computer Science and Engineering</h3>
-              <p>College: BVRIT, Narsapur</p>
-              <p>CGPA: 8.06</p>
+          <div className="portrait">
+            <div className="portrait-ring">
+              <img src={photo} alt="Priyadarshini" />
             </div>
+            <span className="sparkle sparkle-one">✦</span>
+            <span className="sparkle sparkle-two">✧</span>
+          </div>
 
-            <div className="eduinfo">
-              <h3>Diploma – Computer Science</h3>
-              <p>College: Government Women's Polytechnic College</p>
-              <p>Year: 2020–2023</p>
-              <p>CGPA: 8.47</p>
-            </div>
+          <div className="portrait-caption">
+            <span>THE PERSON BEHIND THE WORK</span>
+            <span>01 / 05</span>
+          </div>
+        </div>
 
-            <div className="eduinfo">
-              <h3>Schooling – CBSE</h3>
-              <p>School: Kendriya Vidyalaya</p>
-              <p>Year: 2020</p>
-              <p>CGPA: 8.01</p>
-            </div>
+      </section>
 
+      {/* EDUCATION */}
+      <section className="education section" id="education">
+
+        <div className="section-intro">
+          <p className="section-label">01 — THE FOUNDATION</p>
+          <h2>My Education<span>.</span></h2>
+          <p>A journey of learning and growing.</p>
+
+          <div className="education-decoration">🎓</div>
+        </div>
+
+        <div className="education-cards">
+
+          <div className="education-card">
+            <div className="education-icon">🎓</div>
+            <p className="education-label">GRADUATE</p>
+            <h3>B.Tech</h3>
+            <p>Computer Science and Engineering</p>
+            <small>BVRIT, Narsapur</small>
+            <div className="cgpa">8.06 <span>CGPA</span></div>
+          </div>
+
+          <div className="education-card">
+            <div className="education-icon">📖</div>
+            <p className="education-label">DIPLOMA</p>
+            <h3>Diploma</h3>
+            <p>Computer Science</p>
+            <small>Government Women's Polytechnic</small>
+            <div className="cgpa">8.47 <span>CGPA</span></div>
+          </div>
+
+          <div className="education-card">
+            <div className="education-icon">🏫</div>
+            <p className="education-label">SCHOOLING</p>
+            <h3>CBSE</h3>
+            <p>School Education</p>
+            <small>Kendriya Vidyalaya · 2020</small>
+            <div className="cgpa">8.01 <span>CGPA</span></div>
           </div>
 
         </div>
+      </section>
 
+      {/* SKILLS */}
+      <section className="skills section" id="skills">
 
-        {/* SKILLS */}
+        <div className="section-intro">
+          <p className="section-label">02 — MY CREATIVE TOOLKIT</p>
+          <h2>Tools &<br />Technologies<span>.</span></h2>
+          <p>Technologies I use to bring ideas to life.</p>
+        </div>
 
-        <div className="skills">
+        <div className="skills-display">
 
-          <h1>🌿 My Skills 🌿</h1>
-
-          <div className="skill-list">
-
-            <div className="skill-card">
-              <img src={image2} alt="HTML5" />
-              <p>HTML5</p>
+          <div className="skill-tile">
+            <div className="skill-logo">
+              <img src={html} alt="HTML5" />
             </div>
+            <h3>HTML5</h3>
+          </div>
 
-            <div className="skill-card">
-              <img src={image3} alt="CSS3" />
-              <p>CSS3</p>
+          <div className="skill-tile">
+            <div className="skill-logo">
+              <img src={css} alt="CSS3" />
             </div>
+            <h3>CSS3</h3>
+          </div>
 
-            <div className="skill-card">
-              <img src={image1} alt="JavaScript" />
-              <p>JavaScript</p>
+          <div className="skill-tile">
+            <div className="skill-logo">
+              <img src={javascript} alt="JavaScript" />
             </div>
+            <h3>JavaScript</h3>
+          </div>
 
+          <div className="skill-tile">
+            <div className="skill-logo react-logo">⚛</div>
+            <h3>React</h3>
+          </div>
+
+          <div className="skill-tile">
+            <div className="skill-logo bootstrap-logo">B</div>
+            <h3>Bootstrap</h3>
           </div>
 
         </div>
+      </section>
 
+      {/* PROJECTS */}
+      <section className="projects section" id="projects">
 
-        {/* PROJECTS */}
+        <div className="section-intro">
+          <p className="section-label">03 — A FEW THINGS I'VE MADE</p>
+          <h2>Selected<br />Projects<span>.</span></h2>
+          <p>Ideas turned into real experiences.</p>
+        </div>
 
-        <div className="projects" id="projects">
+        <div className="project-list">
 
-          <h1>🌿 My Projects 🌿</h1>
+          <article className="project-card">
+            <img src={project1} alt="FridgeMate project" />
 
-          <div className="projects-list">
-
-            {/* PROJECT 1 */}
-
-            <div className="project-card">
-
-              <img src={project1} alt="FridgeMate Smart Refrigerator" />
-
-              <div className="project-content">
-                <h2>FridgeMate – Smart Refrigerator</h2>
-
-                <p>
-                  A smart refrigerator website concept that
-                  helps users manage food items, monitor
-                  expiry dates, and organize groceries.
+            <div className="project-overlay">
+              <span className="project-count">01 / 02</span>
+              <div>
+                <p>SMART REFRIGERATOR CONCEPT</p>
+                <h3>FridgeMate <span>↗</span></h3>
+                <p className="project-description">
+                  A smart refrigerator website to
+                  manage food items and expiry dates.
                 </p>
-
-                <h4>HTML · CSS · JavaScript</h4>
+                <div className="project-tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
               </div>
-
             </div>
+          </article>
 
+          <article className="project-card">
+            <img src={project2} alt="CyberScope project" />
 
-            {/* PROJECT 2 */}
-
-            <div className="project-card">
-
-              <img src={project2} alt="CyberScope" />
-
-              <div className="project-content">
-                <h2>CyberScope</h2>
-
-                <p>
+            <div className="project-overlay">
+              <span className="project-count">02 / 02</span>
+              <div>
+                <p>CYBERSECURITY PLATFORM</p>
+                <h3>CyberScope <span>↗</span></h3>
+                <p className="project-description">
                   An interactive cybersecurity learning
-                  platform that simulates security incidents
-                  and helps users understand detection
-                  and response.
+                  platform.
                 </p>
-
-                <h4>HTML · CSS · JavaScript</h4>
+                <div className="project-tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
               </div>
-
             </div>
-
-          </div>
+          </article>
 
         </div>
+      </section>
 
+      {/* CONTACT */}
+      <section className="contact" id="contact">
 
-        {/* FOOTER */}
+        <div className="contact-heading">
+          <p className="section-label">04 — LET'S CONNECT</p>
+          <h2>
+            Let's create<br />
+            something <span>meaningful.</span>
+          </h2>
+        </div>
 
-        <div className="footer">
+        <div className="contact-middle">
           <p>
-            © 2026 Priya. Let's connect! &nbsp; | &nbsp;
-            Email &nbsp; | &nbsp;
-            LinkedIn &nbsp; | &nbsp;
-            GitHub
+            I'm always interested in learning,
+            collaborating and exploring new
+            opportunities.
           </p>
         </div>
 
-      </div>
-    </>
+        <a href="gindira1809gmail.com" className="contact-button">
+          Get in Touch <span>↗</span>
+        </a>
+
+      </section>
+
+      {/* FOOTER */}
+      <footer className="footer">
+        <a href="#home" className="logo"><span></span></a>
+        <p>© 2026 Priyadarshini. All rights reserved.</p>
+        <a href="#home">BACK TO TOP ↑</a>
+      </footer>
+
+    </div>
   )
 }
 
