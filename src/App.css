@@ -1,0 +1,363 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+/* GENERAL */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf7ed;
+  color: #303328;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.container {
+  width: 100%;
+  overflow: hidden;
+  background-color: #faf7ed;
+}
+
+
+/* HEADER */
+
+.main {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  padding: 0 4%;
+  border-bottom: 1px solid #dedbc9;
+}
+
+.main h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  letter-spacing: 2px;
+  color: #536342;
+}
+
+
+/* INTRODUCTION */
+
+.hero {
+  min-height: 390px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 13%;
+  gap: 45px;
+}
+
+.hero-text {
+  width: 60%;
+}
+
+.hero-text h3 {
+  font-size: 17px;
+  letter-spacing: 5px;
+  color: #536342;
+  margin-bottom: 10px;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 88px;
+  line-height: 1.05;
+  color: #303328;
+}
+
+.hero-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: #536342;
+  margin-bottom: 12px;
+}
+
+.hero-text p {
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 550px;
+}
+
+
+/* PROFILE IMAGE */
+
+.hero-image {
+  width: 300px;
+  height: 300px;
+  border: 8px solid #dce1c5;
+  outline: 3px solid #a9b68c;
+  border-radius: 50%;
+  padding: 5px;
+  flex-shrink: 0;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+
+
+/* EDUCATION */
+
+.edu {
+  width: calc(100% - 40px);
+  min-height: 270px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+  background-color: #e9ead2;
+  margin: 10px 20px;
+  padding: 25px 40px;
+  border-radius: 18px;
+}
+
+.edu-left {
+  width: 43%;
+  padding: 15px;
+}
+
+.edu-left h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  margin-bottom: 18px;
+  color: #303328;
+}
+
+.edu-left h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  margin-bottom: 14px;
+}
+
+.edu-left p {
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 370px;
+}
+
+.edu-right {
+  width: 57%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-left: 3px solid #89936c;
+  padding-left: 25px;
+}
+
+.eduinfo {
+  width: 100%;
+  background-color: #fffaf0;
+  padding: 14px 18px;
+  border-radius: 17px;
+  box-shadow: 0 3px 7px rgba(50, 60, 40, 0.08);
+}
+
+.eduinfo h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.eduinfo p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* SKILLS */
+
+.skills {
+  padding: 30px 4%;
+  text-align: center;
+}
+
+.skills h1,
+.projects h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin-bottom: 23px;
+  color: #303328;
+}
+
+.skill-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.skill-card {
+  width: 150px;
+  height: 105px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  background-color: #fffaf0;
+  border: 1px solid #e5e0d2;
+  border-radius: 17px;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 12px rgba(50, 60, 40, 0.12);
+}
+
+.skill-card img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.skill-card p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+/* PROJECTS */
+
+.projects {
+  padding: 25px 4% 40px;
+  text-align: center;
+}
+
+.projects-list {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+}
+
+.project-card {
+  width: 46%;
+  max-width: 500px;
+  background-color: #fffaf0;
+  border: 1px solid #e5e0d2;
+  border-radius: 18px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 4px 9px rgba(50, 60, 40, 0.10);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(50, 60, 40, 0.15);
+}
+
+.project-card > img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 15px;
+}
+
+.project-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+
+.project-content p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.project-content h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #536342;
+}
+
+
+/* FOOTER */
+
+.footer {
+  background-color: #536342;
+  color: #fffaf0;
+  padding: 25px 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 35px 6%;
+    gap: 25px;
+  }
+
+  .hero-text {
+    width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 60px;
+  }
+
+  .hero-text h2 {
+    font-size: 28px;
+  }
+
+  .hero-image {
+    width: 230px;
+    height: 230px;
+  }
+
+  .edu {
+    flex-direction: column;
+    padding: 25px 18px;
+  }
+
+  .edu-left,
+  .edu-right {
+    width: 100%;
+  }
+
+  .edu-right {
+    margin-left: 10px;
+  }
+
+  .skill-card {
+    width: 120px;
+  }
+
+  .projects-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .project-card {
+    width: 100%;
+  }
+
+  .footer {
+    line-height: 2;
+  }
+
+}
+
